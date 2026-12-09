@@ -1,6 +1,6 @@
 Name:           lemonade
 Version:        2026.50.10
-Release:        2%{?dist}
+Release:        1%{?dist}
 Summary:        Lightweight, high-performance local LLM server
 License:        Apache-2.0
 URL:            https://lemonade-server.ai/
@@ -379,6 +379,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lemonade-web.desktop
 %{_datadir}/metainfo/ai.lemonadeserver.webapp.metainfo.xml
 
 %changelog
+* Wed Dec 09 2026 Arun Babu Neelicattu <arun.neelicattu@gmail.com> 2026.50.10-1
+- Bump version to 2026.50.10 and update submodule (arun.neelicattu@gmail.com)
+
 * Thu Nov 26 2026 Arun Babu Neelicattu <arun.neelicattu@gmail.com> 2026.48.3-2
 - fix(spec): restore huggingface cache directory without colon-joined env
   (arun.neelicattu@gmail.com)
