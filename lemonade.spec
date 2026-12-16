@@ -379,6 +379,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lemonade-web.desktop
 %{_datadir}/metainfo/ai.lemonadeserver.webapp.metainfo.xml
 
 %changelog
+* Wed Dec 16 2026 Arun Babu Neelicattu <arun.neelicattu@gmail.com> 2026.51.5-1
+- Bump version to 2026.51.5 and update submodule (arun.neelicattu@gmail.com)
+
 * Wed Dec 09 2026 Arun Babu Neelicattu <arun.neelicattu@gmail.com> 2026.50.10-1
 - Bump version to 2026.50.10 and update submodule (arun.neelicattu@gmail.com)
 
