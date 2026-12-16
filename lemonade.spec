@@ -1,5 +1,5 @@
 Name:           lemonade
-Version:        2026.50.10
+Version:        2026.51.5
 Release:        1%{?dist}
 Summary:        Lightweight, high-performance local LLM server
 License:        Apache-2.0
